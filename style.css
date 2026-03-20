@@ -94,7 +94,7 @@ nav a{
 nav a:hover{ 
     background-color:#38bdf8;
     color:#0f172a;
-    text-decoration: none; 
+    text-decoration: underline; 
 } 
    
 section{ 
@@ -184,7 +184,7 @@ h2{
 }
 
 .project img{
-    width:100%;
+    width:17%;
     border-radius:5px;
     margin-bottom:10px;
 }
@@ -192,6 +192,23 @@ h2{
 .project a{
     color:#38bdf8;
     text-decoration:underline;
+}
+
+.skills-container {
+    display: flex;
+    justify-content: flex-start;
+    margin-top: 10px;
+}
+
+.skill {
+    background-color: #1e293b;
+    color: #e2e8f0;
+    border: 1px solid #334155;
+    padding: 12px 18px;
+    border-radius: 10px;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.25);
+    width: fit-content;
+    font-weight: bold;
 }
 
 
@@ -218,4 +235,13 @@ h2{
 
 .contact-form button:hover{
     background:#0ea5e9;
+}
+.email::before{
+    content: "\2709"
+}
+/*.phone_no::before{
+    content: "☎ "
+}*/
+.linkedin::before{
+     content: "\1F310"
 }
